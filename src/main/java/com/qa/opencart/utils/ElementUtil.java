@@ -42,6 +42,7 @@ public class ElementUtil {
 		this.driver = driver;
 		act = new Actions(driver);
 		jsUtil = new JavaScriptUtil(driver);
+		//altering file for VCS learnings-Rahul
 	}
 
 	public void doSendKeys(By locator, String value) {
